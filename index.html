@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Webora Studios creates elegant, modern websites for businesses. Your Vision. Our Design.">
+<meta name="theme-color" content="#f8f5ef">
+<title>Princess Ukpong | Webora Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F8F5EF;--white:#fff;--brown:#A47755;--dark:#75533B;--ink:#211E1B;--grey:#77716B;--sand:#E9DFD2;--line:#e8e0d7}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}
+.container{width:min(1120px,90%);margin:auto}
+.top-note{background:var(--ink);color:white;text-align:center;padding:8px 12px;font-size:11px;letter-spacing:2px}
+.founder-heading{text-align:center;padding:28px 15px 20px;background:var(--cream)}
+.founder-heading h1{font:700 clamp(34px,7vw,66px)/1.1 "Playfair Display",serif;letter-spacing:3px}
+.founder-line{width:82px;height:2px;background:var(--brown);margin:14px auto 0}
+header{position:sticky;top:0;z-index:10;background:rgba(248,245,239,.97);border-bottom:1px solid var(--line)}
+nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font:700 25px "Playfair Display",serif;letter-spacing:1px}.logo span{color:var(--brown)}
+.nav-links{display:flex;gap:25px;list-style:none;font-size:13px;font-weight:600}
+.nav-links a:hover{color:var(--brown)}
+.btn{display:inline-block;background:var(--ink);color:white;padding:13px 22px;border:1px solid var(--ink);font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;transition:.2s}
+.btn:hover{background:var(--brown);border-color:var(--brown);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--ink)}
+.menu-toggle{display:none;border:0;background:none;font-size:27px}
+.hero{padding:82px 0}
+.hero-grid,.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.eyebrow{color:var(--brown);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:16px}
+h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.18}
+.hero h2{font-size:clamp(42px,6vw,70px);letter-spacing:-2px}
+.hero h2 em{color:var(--brown)}
+.hero p.desc{color:var(--grey);font-size:15px;max-width:490px;margin:22px 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-photo{height:430px;position:relative;background:var(--sand)}
+.hero-photo img,.about-photo img,.project img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-label{position:absolute;bottom:18px;left:18px;background:white;padding:12px 17px;font:17px "Playfair Display",serif}
+.strip{text-align:center;border-block:1px solid var(--line);padding:20px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--grey)}
+section{padding:82px 0}
+.heading{max-width:650px;margin:0 auto 42px;text-align:center}
+.heading h2{font-size:clamp(33px,4vw,48px);margin-bottom:13px}
+.heading p{font-size:14px;color:var(--grey)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{background:white;border:1px solid var(--line);padding:27px;transition:.2s}
+.service:hover{transform:translateY(-5px);border-color:var(--brown)}
+.num{font:25px "Playfair Display",serif;color:var(--brown);margin-bottom:18px}
+.service h3{font-size:22px;margin-bottom:10px}
+.service p,.why p{font-size:13px;color:var(--grey);margin-bottom:18px}
+.enquire{border:0;background:none;color:var(--dark);font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-align:left}
+.about{background:var(--sand)}
+.about-photo{height:420px}
+.about-copy h2{font-size:clamp(34px,4vw,48px);margin-bottom:18px}
+.about-copy p{font-size:14px;color:#625950;margin-bottom:15px}
+.portfolio{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project{background:white;border:1px solid var(--line)}
+.project img{height:260px}
+.project-info{padding:20px}
+.project-info small{color:var(--brown);font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.project-info h3{font-size:23px;margin:6px 0}
+.project-info p{font-size:13px;color:var(--grey)}
+.note{text-align:center;color:var(--grey);font-size:11px;margin-top:18px}
+.process{background:var(--ink);color:white}
+.process .heading p{color:#c5bbb1}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{border-top:1px solid #63574c;padding-top:18px}
+.step span{font:26px "Playfair Display",serif;color:#c49b76}
+.step h3{font-size:20px;margin:12px 0 8px}
+.step p{font-size:12px;color:#c5bbb1}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.why{background:white;border:1px solid var(--line);padding:24px}
+.why h3{font-size:21px;margin-bottom:8px}
+.why p{margin:0}
+.cta{background:var(--sand);text-align:center}
+.cta h2{font-size:clamp(34px,5vw,54px);max-width:730px;margin:0 auto 16px}
+.cta p{max-width:520px;margin:0 auto 25px;color:var(--grey);font-size:14px}
+.faq{max-width:760px;margin:auto}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:14px}
+details p{padding-top:12px;color:var(--grey);font-size:13px}
+.contact-copy h2{font-size:clamp(35px,4vw,48px);margin-bottom:15px}
+.contact-copy p{color:var(--grey);font-size:14px;margin-bottom:23px}
+.contact-card{background:white;border:1px solid var(--line);padding:28px}
+.contact-card p{font-size:12px;color:var(--grey);margin-bottom:4px}
+.contact-card h3{font-size:22px;margin-bottom:18px}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+footer{background:var(--ink);color:white;padding:42px 0 22px}
+.footer-top{display:flex;justify-content:space-between;gap:25px;padding-bottom:30px}
+.footer-brand h2{font-size:29px;margin-bottom:8px}.footer-brand span{color:#c49b76}
+.footer-brand p{font-size:12px;color:#c5bbb1;max-width:300px}
+.footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#ddd4cb}
+.copyright{text-align:center;border-top:1px solid #4a423a;padding-top:20px;font-size:11px;color:#c5bbb1}
+.copyright strong{color:#c49b76}
+.whatsapp{position:fixed;right:18px;bottom:18px;z-index:20;background:#287c50;color:white;border-radius:30px;padding:13px 18px;font-size:12px;font-weight:700;box-shadow:0 5px 18px #0003}
+@media(max-width:800px){
+.nav-links{display:none;position:absolute;top:75px;left:0;width:100%;padding:22px 5%;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;gap:16px}
+.nav-links.active{display:flex}.menu-toggle{display:block}.nav-cta{display:none}
+.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
+.hero{padding:55px 0}.hero-photo{height:330px}
+.services{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:540px){
+section{padding:62px 0}.services,.portfolio,.steps,.why-grid{grid-template-columns:1fr}
+.founder-heading{padding:23px 10px 17px}.founder-heading h1{letter-spacing:1.5px}
+.footer-top{flex-direction:column}.hero .actions .btn,.contact-actions .btn{width:100%;text-align:center}
+.about-photo{height:300px}.project img{height:220px}
+}
+</style>
+</head>
+<body>
+<div class="top-note">THOUGHTFUL DESIGN · MEANINGFUL DIGITAL EXPERIENCES</div>
+
+<div class="founder-heading">
+  <h1>PRINCESS UKPONG</h1>
+  <div class="founder-line"></div>
+</div>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">WEBORA <span>STUDIOS.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li><li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn nav-cta" href="#contact">Let's Talk</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Welcome to Webora Studios</div>
+      <h2>Your business deserves a <em>beautiful</em> online presence.</h2>
+      <p class="desc">We create elegant, modern and user-friendly websites that help businesses showcase their services, connect with customers and grow their digital presence.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Start Your Project</a>
+        <a class="btn btn-outline" href="#portfolio">Explore Our Work</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85" alt="Elegant creative workspace">
+      <div class="photo-label">Designed with intention.</div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">Design that makes your business easier to discover.</div>
+
+<section id="services">
+  <div class="container">
+    <div class="heading"><div class="eyebrow">What We Do</div><h2>Digital solutions for ambitious businesses.</h2><p>Whether you're starting out or refreshing your brand, we help bring your ideas to life online.</p></div>
+    <div class="services">
+      <article class="service"><div class="num">01</div><h3>Business Websites</h3><p>Professional websites that introduce your business, communicate what you offer and help customers reach you.</p><button class="enquire" onclick="order('Business Website')">Enquire about this service →</button></article>
+      <article class="service"><div class="num">02</div><h3>E-commerce Websites</h3><p>Beautiful online storefronts that help customers explore your products and enquire or shop with ease.</p><button class="enquire" onclick="order('E-commerce Website')">Enquire about this service →</button></article>
+      <article class="service"><div class="num">03</div><h3>Website Redesign</h3><p>Give an existing website a fresh, polished and more user-friendly look that reflects your brand.</p><button class="enquire" onclick="order('Website Redesign')">Enquire about this service →</button></article>
+      <article class="service"><div class="num">04</div><h3>Landing Pages</h3><p>Focused pages designed to introduce an offer, promote a service or guide visitors towards a next step.</p><button class="enquire" onclick="order('Landing Page')">Enquire about this service →</button></article>
+      <article class="service"><div class="num">05</div><h3>Restaurant Websites</h3><p>Showcase your menu, location, opening hours and contact details in one convenient online destination.</p><button class="enquire" onclick="order('Restaurant Website')">Enquire about this service →</button></article>
+      <article class="service"><div class="num">06</div><h3>Portfolio Websites</h3><p>Present your skills, work and professional identity with a website built around your goals.</p><button class="enquire" onclick="order('Portfolio Website')">Enquire about this service →</button></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-photo"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85" alt="Bright modern studio"></div>
+    <div class="about-copy"><div class="eyebrow">A Little About Us</div><h2>Good design is more than just appearance.</h2>
+      <p>At Webora Studios, we believe every business deserves a digital presence that reflects its value and makes a lasting impression.</p>
+      <p>Our focus is on creating clean, thoughtful and accessible websites that help businesses communicate clearly and make it easier for customers to discover what they offer.</p>
+      <p>From the first idea to the final website, we aim to make the experience straightforward, collaborative and creative.</p>
+      <a class="btn" href="#contact">Work With Us</a>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="container">
+    <div class="heading"><div class="eyebrow">Selected Concepts</div><h2>Ideas brought to the digital world.</h2><p>A look at the kinds of visual experiences we can create for different businesses.</p></div>
+    <div class="portfolio">
+      <article class="project"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85" alt="Restaurant interior"><div class="project-info"><small>Restaurant Concept</small><h3>Dining & Hospitality</h3><p>A welcoming online experience for restaurants, cafés and food businesses.</p></div></article>
+      <article class="project"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=85" alt="Fashion boutique"><div class="project-info"><small>Fashion Concept</small><h3>Fashion & Retail</h3><p>A stylish digital storefront for boutiques and fashion-focused brands.</p></div></article>
+      <article class="project"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Interior design"><div class="project-info"><small>Interior Concept</small><h3>Interior & Lifestyle</h3><p>A clean, visual-first website for creative and lifestyle businesses.</p></div></article>
+      <article class="project"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Professional workspace"><div class="project-info"><small>Corporate Concept</small><h3>Professional Services</h3><p>A polished online presence for consultants and service-based businesses.</p></div></article>
+    </div>
+    <p class="note">These are illustrative concepts, not claims of completed client projects. Replace them with screenshots of your real work as your portfolio grows.</p>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <div class="heading"><div class="eyebrow">How It Works</div><h2>A simple process. A thoughtful result.</h2><p>We keep every project organised so you know what happens from the first conversation to launch.</p></div>
+    <div class="steps">
+      <article class="step"><span>01</span><h3>Let's Talk</h3><p>Tell us about your business, goals and the kind of website you have in mind.</p></article>
+      <article class="step"><span>02</span><h3>Plan & Design</h3><p>We agree on the project scope and create a design that suits your brand.</p></article>
+      <article class="step"><span>03</span><h3>Build & Review</h3><p>Your website is developed and shared for feedback and agreed revisions.</p></article>
+      <article class="step"><span>04</span><h3>Launch</h3><p>Once approved and agreed arrangements are complete, your website is ready to go live.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="heading"><div class="eyebrow">Why Webora Studios</div><h2>Your business deserves thoughtful attention.</h2></div>
+    <div class="why-grid">
+      <article class="why"><h3>Designed Around Your Brand</h3><p>Your website should reflect your business identity, not look like a generic template.</p></article>
+      <article class="why"><h3>Mobile-Friendly Experiences</h3><p>We focus on layouts that are easy to use on phones, tablets and computers.</p></article>
+      <article class="why"><h3>Clear Communication</h3><p>We discuss your needs, explain the process and keep you informed as the project progresses.</p></article>
+      <article class="why"><h3>Built With Purpose</h3><p>Every section helps visitors understand your business and what to do next.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container"><div class="eyebrow">Let's Create Something Great</div><h2>Your next business milestone could start with a website.</h2><p>Have an idea? Tell us about your business and let's discuss a website that works for your goals.</p><button class="btn" onclick="order('New Website Project')">Discuss Your Project</button></div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="heading"><div class="eyebrow">Frequently Asked Questions</div><h2>Good questions. Clear answers.</h2></div>
+    <div class="faq">
+      <details><summary>How do I get started?</summary><p>Send us a WhatsApp message describing your business and the type of website you need. We'll discuss your requirements and next steps.</p></details>
+      <details><summary>How much does a website cost?</summary><p>Pricing depends on the type of website, features required and project scope. Contact us for a quotation.</p></details>
+      <details><summary>Will my website work on mobile phones?</summary><p>Yes. We aim to create responsive layouts that adapt to mobile phones, tablets and desktop screens.</p></details>
+      <details><summary>Can you redesign my existing website?</summary><p>Yes. We can discuss improvements to your current website's appearance, layout and user experience.</p></details>
+      <details><summary>How long does a project take?</summary><p>Timelines depend on project size, features and how quickly content and feedback are provided. We'll discuss an estimate before work begins.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact-grid">
+    <div class="contact-copy"><div class="eyebrow">Get In Touch</div><h2>Let's bring your vision online.</h2><p>Ready to give your business a professional online presence? Reach out and tell us what you have in mind.</p><a class="btn" href="https://wa.me/2349027562535" target="_blank" rel="noopener">Chat With Us on WhatsApp</a></div>
+    <div class="contact-card"><p>WhatsApp / Phone</p><h3>09027562535</h3><p>Studio</p><h3>Webora Studios</h3><p>Tagline</p><h3>Your Vision. Our Design.</h3><div class="contact-actions"><a class="btn" href="https://wa.me/2349027562535" target="_blank" rel="noopener">WhatsApp Us</a><a class="btn btn-outline" href="tel:+2349027562535">Call Us</a></div></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><h2>Webora<span>.</span></h2><p>Thoughtful websites for businesses with a vision. Your Vision. Our Design.</p></div>
+      <div class="footer-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Webora Studios. All rights reserved.<br>Created by <strong>Princess Ukpong</strong></p>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2349027562535?text=Hello%20Webora%20Studios!%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Us</a>
+
+<script>
+const whatsappNumber = "2349027562535";
+function order(service){
+  const message = `Hello Webora Studios! I am interested in your ${service}. I would like to discuss my project and get a quotation.`;
+  window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,"_blank");
+}
+const menuToggle=document.getElementById("menuToggle");
+const navLinks=document.getElementById("navLinks");
+menuToggle.addEventListener("click",()=>navLinks.classList.toggle("active"));
+document.querySelectorAll(".nav-links a").forEach(link=>link.addEventListener("click",()=>navLinks.classList.remove("active")));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
